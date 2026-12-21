@@ -2,7 +2,7 @@
 
 **Version :** 3.1  
 **Dernière mise à jour :** 21/12/2026  
-**Titulaire des droits :** CroixMiroir16 (pseudonyme GitHub)
+**Titulaire des droits :** CroixMiroir16
 
 ---
 
