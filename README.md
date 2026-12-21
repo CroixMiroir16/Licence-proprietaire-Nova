@@ -12,8 +12,8 @@
 
 » L'écosystème comprend actuellement deux bots Discord :
 
-- 🤖 | **Nova Main** : Bot principal dédié à la modération, la gestion, l'administration et aux utilitaires.
-- 💰 | **Nova Éco** : Bot dédié à l'économie virtuelle, aux systèmes monétaires et aux jeux.
+<img src="./assets/NewNovaIcon.png" width="20" height="20" alt="Nova Main"> | **Nova Main** : Bot principal dédié à la modération, la gestion, l'administration et aux utilitaires.
+<img src="./assets/NewNova2Icon.png" width="20" height="20" alt="Nova Main"> | **Nova Éco** : Bot dédié à l'économie virtuelle, aux systèmes monétaires et aux jeux.
 
 » Cette licence couvre également les futures additions officiellement intégrées à l'écosystème Nova™.
 
