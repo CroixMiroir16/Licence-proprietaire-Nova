@@ -6,6 +6,10 @@
 
 ---
 
+<p align="center">
+  <img src="./assets/NewNovaBanner.png" width="100%" alt="Nova">
+</p>
+
 » Bienvenue sur la page de **licence officielle de l'écosystème Nova™**.
 
 » Cette licence définit les conditions d'utilisation, les droits et les restrictions applicables aux projets Nova™.
@@ -13,12 +17,12 @@
 » L'écosystème comprend actuellement deux bots Discord :
 
 <p>
-  <img src="./assets/NewNovaIcon.png" width="36" height="36" align="middle">
+  <img src="./assets/NewNovaIcon.png" width="42" height="42" align="middle">
   <strong>Nova Main</strong> : Bot principal dédié à la modération, la gestion, l'administration et aux utilitaires.
 </p>
 
 <p>
-  <img src="./assets/NewNova2Icon.png" width="36" height="36" align="middle">
+  <img src="./assets/NewNova2Icon.png" width="42" height="42" align="middle">
   <strong>Nova Éco</strong> : Bot dédié à l'économie virtuelle, aux systèmes monétaires et aux jeux.
 </p>
 
