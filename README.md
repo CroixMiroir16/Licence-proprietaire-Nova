@@ -17,7 +17,7 @@
 
 » Cette licence couvre également les futures additions officiellement intégrées à l'écosystème Nova™.
 
-» Nova™ est un ensemble de projets propriétaires. Son utilisation ne confère aucun droit de propriété sur ses logiciels ou ressources.
+» L'utilisation de Nova™ n'accorde aucun droit de propriété sur ses codes, fonctionnalités ou ressources.
 
 ---
 
