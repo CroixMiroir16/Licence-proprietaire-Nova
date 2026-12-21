@@ -8,69 +8,67 @@
 
 » Bienvenue sur la page de **licence officielle de l'écosystème Nova™**.
 
-» Cette licence définit les conditions d'utilisation, les droits, les restrictions et les autorisations applicables aux différents logiciels et projets composant l'écosystème **Nova™**.
+» Cette licence définit les conditions d'utilisation, les droits et les restrictions applicables aux projets Nova™.
 
-» Celui-ci comprend actuellement deux bots Discord distincts :
+» L'écosystème comprend actuellement deux bots Discord :
 
-- 🤖 | **Nova Main** : Bot principal regroupant des fonctionnalités de modération, de gestion, d'administration, d'utilitaires et diverses autres fonctionnalités.
-- 💰 | **Nova Éco** : Bot dédié à l'économie virtuelle, comprenant notamment des fonctionnalités monétaires, des jeux et des systèmes économiques.
+- 🤖 | **Nova Main** : Bot principal dédié à la modération, la gestion, l'administration et aux utilitaires.
+- 💰 | **Nova Éco** : Bot dédié à l'économie virtuelle, aux systèmes monétaires et aux jeux.
 
-» Cette licence s'applique également aux futures additions officiellement intégrées à l'écosystème Nova™, sous réserve des droits détenus sur leurs différents composants.
+» Cette licence couvre également les futures additions officiellement intégrées à l'écosystème Nova™.
 
-» L'écosystème Nova™ constitue un ensemble de projets propriétaires. Son utilisation ne confère aucun droit de propriété sur les logiciels, leurs codes sources ou leurs ressources.
+» Nova™ est un ensemble de projets propriétaires. Son utilisation ne confère aucun droit de propriété sur ses logiciels ou ressources.
 
 ---
 
 ## 📂 0. Définitions
 
-» Les termes suivants sont utilisés dans cette licence :
+» Voici les principaux termes utilisés dans cette licence :
 
-- 🔩 | **Écosystème Nova™** : Désigne l'ensemble des bots, logiciels, projets et additions officiellement associés à l'identité Nova™.
-- 🔩 | **Nova Main** : Désigne le bot Discord principal, consacré notamment à la modération, la gestion, l'administration et aux utilitaires.
-- 🔩 | **Nova Éco** : Désigne le bot Discord consacré aux fonctionnalités économiques, monétaires et ludiques.
-- 🔩 | **Titulaire des droits** : Désigne CroixMiroir16, sous son pseudonyme GitHub, pour les éléments originaux dont il détient effectivement les droits.
-- 🔩 | **Licence** : Désigne le présent document et l'ensemble de ses conditions.
-- 🔩 | **Code source** : Désigne les fichiers de programmation, scripts, fonctions, configurations et autres éléments techniques permettant le fonctionnement ou le développement des projets.
-- 🔩 | **Ressources** : Désigne les images, icônes, éléments graphiques, textes, documents et autres contenus associés aux projets.
-- 🔩 | **Utilisateur** : Désigne toute personne utilisant l'un des bots ou ayant accès à ses fonctionnalités.
-- 🔩 | **Contribution** : Désigne toute proposition, correction, création ou modification fournie par un tiers en vue de son éventuelle intégration dans un projet.
-- 🔩 | **Autorisation écrite** : Désigne un accord explicite du titulaire des droits, conservé sous une forme permettant d'en établir l'existence et le contenu.
-- 🔩 | **Utilisation commerciale** : Désigne toute utilisation des projets ou de leurs éléments dans un but lucratif, professionnel ou visant à procurer un avantage économique direct ou indirect.
+- 🔩 | **Écosystème Nova™** : Ensemble des bots, logiciels et projets officiellement associés à Nova™.
+- 🔩 | **Nova Main** : Bot Discord dédié à la modération, la gestion, l'administration et aux utilitaires.
+- 🔩 | **Nova Éco** : Bot Discord consacré à l'économie virtuelle et aux fonctionnalités ludiques.
+- 🔩 | **Titulaire des droits** : CroixMiroir16, sous son pseudonyme GitHub, pour ses créations originales.
+- 🔩 | **Licence** : Ensemble des conditions définissant les droits et restrictions applicables.
+- 🔩 | **Code source** : Fichiers, scripts et fonctions permettant le développement des projets.
+- 🔩 | **Ressources** : Images, icônes, textes, documents et éléments graphiques associés.
+- 🔩 | **Utilisateur** : Toute personne utilisant l'un des bots ou ses fonctionnalités.
+- 🔩 | **Contribution** : Toute création ou modification proposée par un tiers.
+- 🔩 | **Autorisation écrite** : Accord explicite du titulaire des droits, conservé sous une forme vérifiable.
+- 🔩 | **Utilisation commerciale** : Utilisation visant un revenu, un avantage économique ou une activité professionnelle.
 
 ---
 
 ## 📌 1. Droits d'auteur et propriété intellectuelle
 
-» **L'écosystème Nova™ est composé de logiciels propriétaires protégés par le droit d'auteur et les dispositions applicables en matière de propriété intellectuelle.**
+» **L'écosystème Nova™ regroupe des logiciels propriétaires protégés par le droit d'auteur.**
 
-- 🪛 | Les éléments originaux créés par le titulaire des droits, notamment les codes sources, scripts, fonctionnalités originales, ressources graphiques et documentations, sont protégés par le droit d'auteur.
-- 🪛 | Les droits sur ces créations originales appartiennent à leurs auteurs ou titulaires respectifs.
-- 🪛 | La présente licence ne constitue aucune cession de droits de propriété intellectuelle aux utilisateurs.
-- 🪛 | Aucun utilisateur ne peut revendiquer la propriété des créations originales de Nova™ du seul fait de leur utilisation ou de leur participation à un projet.
-- 🪛 | Les composants, bibliothèques et ressources appartenant à des tiers restent soumis à leurs propres licences et conditions.
+- 🪛 | Les codes sources, scripts, fonctionnalités originales et ressources créés par le titulaire sont protégés.
+- 🪛 | Les droits sur chaque création appartiennent à son auteur ou titulaire respectif.
+- 🪛 | Cette licence n'entraîne aucune cession de propriété intellectuelle aux utilisateurs.
+- 🪛 | L'utilisation ou la participation à un projet ne confère aucun droit de propriété.
+- 🪛 | Les composants et ressources tiers restent soumis à leurs propres licences.
 
-» **Tous les éléments de l'écosystème Nova™ ne sont pas nécessairement la propriété exclusive du titulaire des droits.** Les droits des contributeurs et des tiers demeurent réservés.
+» Les droits des contributeurs et des autres titulaires restent pleinement réservés.
 
 ---
 
 ## 🚫 2. Restrictions et interdictions
 
-» **Sans autorisation écrite préalable du titulaire des droits, il est interdit de :**
+» **Sans autorisation écrite préalable, il est interdit de :**
 
-- ❌ | Copier, reproduire ou extraire tout ou partie des codes sources propriétaires des projets Nova™.
-- ❌ | Redistribuer, publier ou mettre à disposition les fichiers, codes ou ressources propriétaires.
-- ❌ | Modifier, adapter, traduire ou créer une version dérivée des éléments propriétaires en vue de leur exploitation ou de leur redistribution.
-- ❌ | Revendre, commercialiser, louer ou exploiter les éléments propriétaires des projets.
-- ❌ | Présenter Nova Main, Nova Éco ou leurs créations originales comme étant ses propres réalisations.
-- ❌ | Supprimer, masquer ou altérer les mentions de propriété intellectuelle présentes dans les éléments protégés.
-- ❌ | Utiliser les codes ou ressources propriétaires pour développer, distribuer ou commercialiser une copie non autorisée des projets.
-- ❌ | Diffuser des fichiers internes, identifiants, configurations privées ou informations confidentielles des projets.
+- ❌ | Copier, reproduire ou extraire le code source propriétaire des projets Nova™.
+- ❌ | Publier, distribuer ou partager leurs fichiers et ressources propriétaires.
+- ❌ | Modifier ou adapter leurs éléments propriétaires en vue de leur exploitation ou redistribution.
+- ❌ | Revendre, louer ou commercialiser leurs codes et ressources.
+- ❌ | Revendiquer la paternité des créations originales de Nova™.
+- ❌ | Supprimer ou modifier leurs mentions de propriété intellectuelle.
+- ❌ | Développer ou distribuer une copie non autorisée à partir de leurs éléments propriétaires.
+- ❌ | Diffuser leurs identifiants, configurations privées ou informations confidentielles.
 
-» Ces restrictions s'appliquent sous réserve des exceptions et droits impératifs prévus par la législation applicable.
+» Ces restrictions respectent les exceptions et droits impératifs prévus par la loi.
 
-» **L'utilisation normale des fonctionnalités publiques de Nova Main et Nova Éco sur Discord reste autorisée**, dans les limites de cette licence.
-
-» L'accès aux fonctionnalités des bots ne donne aucun droit d'accès à leurs codes sources privés.
+» **L'utilisation normale des fonctionnalités publiques reste autorisée**, sans accès au code source privé.
 
 ---
 
@@ -78,69 +76,69 @@
 
 » Les utilisateurs sont autorisés à :
 
-- ✔️ | Ajouter et utiliser Nova Main et Nova Éco sur leurs serveurs Discord, dans les limites des fonctionnalités proposées.
-- ✔️ | Utiliser les commandes et fonctionnalités accessibles publiquement.
-- ✔️ | Suggérer des améliorations et signaler des bugs au titulaire des droits.
+- ✔️ | Ajouter Nova Main et Nova Éco à leurs serveurs Discord.
+- ✔️ | Utiliser librement les commandes et fonctionnalités publiques.
+- ✔️ | Signaler des bugs et proposer des améliorations.
 - ✔️ | Partager les liens officiels des projets et de cette licence.
-- ✔️ | Donner un avis constructif sur les bots, leurs fonctionnalités et leur fonctionnement.
-- ✔️ | Présenter les projets et leurs fonctionnalités à d'autres personnes, sans reproduire ni distribuer leurs éléments propriétaires.
+- ✔️ | Donner des avis constructifs sur les bots et leurs fonctionnalités.
+- ✔️ | Présenter les projets sans reproduire leurs éléments propriétaires.
 
-» **L'utilisation des bots ne confère aucun droit de consultation, de reproduction, de modification ou d'exploitation de leurs codes sources.**
+» **L'utilisation des bots ne donne aucun droit d'accès ou d'exploitation de leurs codes sources.**
 
-» Toute autorisation supplémentaire doit faire l'objet d'un accord écrit préalable.
+» Toute autorisation supplémentaire nécessite un accord écrit préalable.
 
 ---
 
 ## 💼 4. Utilisation commerciale
 
-» **Toute utilisation commerciale de l'écosystème Nova™ est interdite sans autorisation écrite préalable du titulaire des droits.**
+» **Toute utilisation commerciale de l'écosystème Nova™ est interdite sans autorisation écrite préalable.**
 
 » Cette interdiction concerne notamment :
 
-- 💼 | L'utilisation de Nova Main ou Nova Éco dans le cadre d'une activité commerciale ou professionnelle.
-- 💼 | L'utilisation des bots pour promouvoir une entreprise, un produit, un service ou une activité rémunérée.
-- 💼 | L'exploitation de leurs fonctionnalités dans le but de générer des revenus ou un avantage économique.
-- 💼 | La mise à disposition de fonctionnalités des bots dans le cadre d'un service payant.
-- 💼 | La commercialisation, la location ou la revente des bots ou de leurs éléments propriétaires.
-- 💼 | L'intégration des ressources propriétaires dans un produit ou service commercial.
+- 💼 | L'utilisation des bots dans le cadre d'une activité professionnelle ou commerciale.
+- 💼 | Leur utilisation pour promouvoir une entreprise, un produit ou un service.
+- 💼 | L'exploitation de leurs fonctionnalités dans un but lucratif.
+- 💼 | La mise à disposition de leurs fonctionnalités dans un service payant.
+- 💼 | La vente, la location ou la commercialisation des bots et de leurs éléments.
+- 💼 | L'intégration de leurs ressources propriétaires dans un produit commercial.
 
-» L'utilisation personnelle ou communautaire de Nova Main et Nova Éco reste autorisée, à condition de respecter les autres dispositions de cette licence.
+» L'utilisation personnelle et communautaire reste autorisée, sous réserve des autres dispositions.
 
-» Une autorisation commerciale particulière peut être accordée par écrit par le titulaire des droits. Elle peut être limitée à une personne, une activité, une durée ou un usage déterminé.
+» Une autorisation commerciale peut être accordée par écrit, avec des conditions particulières.
 
 ---
 
 ## 🧩 5. Contributions et participations extérieures
 
-» Le titulaire des droits peut accepter des propositions, des corrections ou des contributions provenant de tiers.
+» Le titulaire peut accepter des propositions, corrections et contributions extérieures.
 
-- 🔹 | Toute contribution est volontaire et ne donne pas automatiquement droit à une rémunération ou à une participation à la propriété des projets.
-- 🔹 | L'auteur d'une contribution conserve les droits qu'il détient sur sa création, conformément à la législation applicable.
-- 🔹 | La transmission d'une contribution n'entraîne pas automatiquement une cession de droits au titulaire de Nova™.
-- 🔹 | Toute intégration d'une contribution doit faire l'objet d'une autorisation permettant son utilisation dans le projet concerné.
-- 🔹 | Les conditions particulières de réutilisation, de modification et de distribution d'une contribution peuvent être définies dans un accord distinct.
+- 🔹 | Toute contribution est volontaire et ne donne aucun droit automatique à une rémunération.
+- 🔹 | Chaque contributeur conserve les droits qu'il détient sur ses créations.
+- 🔹 | La transmission d'une contribution n'entraîne aucune cession automatique de droits.
+- 🔹 | Toute intégration nécessite une autorisation adaptée de son auteur.
+- 🔹 | Des conditions particulières peuvent encadrer la réutilisation des contributions.
 
-» Le titulaire des droits se réserve le droit de refuser toute contribution.
+» Le titulaire reste libre de refuser toute contribution.
 
 ---
 
 ## 👤 6. Autorisations particulières
 
-» Certaines personnes peuvent bénéficier d'autorisations spécifiques concernant le développement des projets Nova™.
+» Certaines personnes disposent d'autorisations spécifiques pour participer aux projets Nova™.
 
 **CarailleNoir :**
 
 - 🔑 | Est autorisé à participer à la création et au développement des bots concernés.
-- 🔑 | Peut accéder aux codes et fichiers nécessaires à sa participation aux projets.
-- 🔑 | Peut récupérer et réutiliser librement certains codes des projets Nova™ dans le cadre de ses propres projets.
-- 🔑 | Cette autorisation concerne uniquement les codes expressément identifiés ou validés par le titulaire des droits comme pouvant être réutilisés.
-- 🔑 | Elle ne s'étend pas automatiquement à l'intégralité des codes sources, aux ressources graphiques, aux identifiants, aux informations confidentielles ou aux éléments appartenant à des tiers.
-- 🔑 | Il reste tenu de respecter les droits des auteurs et titulaires de droits tiers.
-- 🔑 | Cette autorisation particulière ne lui confère pas automatiquement la propriété de l'ensemble de l'écosystème Nova™.
+- 🔑 | Peut accéder aux fichiers nécessaires à sa participation.
+- 🔑 | Peut récupérer et réutiliser certains codes Nova™ dans ses propres projets.
+- 🔑 | Seuls les codes identifiés ou validés par écrit sont concernés.
+- 🔑 | Cette autorisation exclut les ressources graphiques, identifiants et informations confidentielles, sauf accord contraire.
+- 🔑 | Les droits des auteurs et titulaires tiers doivent être respectés.
+- 🔑 | Cette autorisation ne lui confère aucune propriété sur l'ensemble de Nova™.
 
-» Les codes concernés peuvent être identifiés directement par écrit, afin d'éviter toute ambiguïté sur les éléments pouvant être récupérés et réutilisés.
+» Les codes autorisés doivent être clairement identifiés par écrit.
 
-» Cette autorisation est personnelle et ne peut pas être transférée à une autre personne sans accord écrit.
+» Cette autorisation est personnelle et ne peut être transférée sans accord écrit.
 
 ---
 
@@ -148,81 +146,81 @@
 
 » En utilisant Nova Main ou Nova Éco, chaque utilisateur s'engage à :
 
-- 🔹 | Respecter les présentes conditions.
-- 🔹 | Respecter les Conditions d'utilisation et les règles applicables de Discord.
-- 🔹 | Ne pas utiliser les bots à des fins frauduleuses, malveillantes ou contraires à la législation.
-- 🔹 | Ne pas tenter de perturber volontairement le fonctionnement des bots ou de leurs services.
+- 🔹 | Respecter les conditions de cette licence.
+- 🔹 | Respecter les Conditions d'utilisation et règles de Discord.
+- 🔹 | Ne pas utiliser les bots à des fins frauduleuses ou malveillantes.
+- 🔹 | Ne pas perturber volontairement leur fonctionnement.
 
-» L'utilisateur demeure responsable de ses propres actions, de l'utilisation qu'il fait des fonctionnalités proposées et du respect des règles applicables à son serveur.
+» Chaque utilisateur reste responsable de ses actions et de l'utilisation des fonctionnalités proposées.
 
-» Les projets Nova™ sont fournis dans les limites de leurs possibilités techniques. Aucune disponibilité permanente, absence d'erreur ou continuité de service n'est garantie.
+» Les projets sont fournis sans garantie de disponibilité permanente ou de fonctionnement sans erreur.
 
-» Aucune disposition de cette licence n'exclut ou ne limite une responsabilité lorsque la loi interdit une telle exclusion ou limitation.
+» Aucune disposition ne limite une responsabilité lorsque la loi l'interdit.
 
 ---
 
 ## 🚫 8. Suspension et sanctions
 
-» En cas de non-respect des présentes conditions, le titulaire des droits se réserve la possibilité de prendre les mesures suivantes, selon la nature et la gravité du manquement :
+» En cas de non-respect de cette licence, le titulaire peut prendre les mesures suivantes :
 
-- 🔴 | Suspendre ou révoquer l'accès de l'utilisateur à l'un ou plusieurs des bots Nova™.
-- 🔴 | Bloquer l'utilisation des bots sur un ou plusieurs serveurs concernés.
-- 🔴 | Effectuer un signalement auprès des plateformes ou services compétents lorsque la situation le justifie.
-- 🔴 | Engager les démarches juridiques appropriées en cas d'atteinte aux droits de propriété intellectuelle ou de tout autre comportement illicite.
+- 🔴 | Suspendre ou révoquer l'accès aux bots concernés.
+- 🔴 | Bloquer leur utilisation sur certains serveurs.
+- 🔴 | Signaler les abus aux plateformes ou services compétents.
+- 🔴 | Engager des démarches juridiques en cas d'infraction.
 
-» Les éventuelles sanctions judiciaires relèvent exclusivement des autorités et juridictions compétentes.
+» Les sanctions judiciaires relèvent exclusivement des autorités compétentes.
 
-» La suspension de l'accès à un bot ne prive pas le titulaire des droits de ses autres recours légaux.
+» Une suspension n'empêche pas l'exercice d'autres recours légaux.
 
 ---
 
 ## 🔄 9. Évolution et modification de la licence
 
-» Le titulaire des droits se réserve la possibilité de faire évoluer cette licence afin de tenir compte des évolutions des projets Nova™, de leur fonctionnement ou de la législation applicable.
+» Le titulaire peut modifier cette licence selon l'évolution des projets ou de la législation.
 
-- 🔹 | Toute nouvelle version doit être publiée avec un numéro de version et une date de mise à jour.
-- 🔹 | Les modifications ne doivent pas être interprétées comme une cession rétroactive de droits.
-- 🔹 | Les nouvelles conditions s'appliquent aux utilisations futures dans les conditions prévues par la législation applicable.
-- 🔹 | Les autorisations particulières déjà accordées restent régies par leurs propres termes, sauf accord contraire ou disposition légale applicable.
+- 🔹 | Chaque nouvelle version comporte un numéro et une date de mise à jour.
+- 🔹 | Aucune modification ne peut entraîner une cession rétroactive de droits.
+- 🔹 | Les nouvelles conditions s'appliquent aux utilisations futures selon la loi.
+- 🔹 | Les autorisations particulières restent soumises à leurs propres conditions.
 
-» La publication d'une nouvelle version ne permet pas de modifier rétroactivement les droits déjà accordés.
+» Une nouvelle version ne modifie pas rétroactivement les droits déjà accordés.
 
 ---
 
 ## 📚 10. Composants et ressources tiers
 
-» Les projets Nova™ peuvent utiliser des bibliothèques, modules, logiciels, services ou ressources développés par des tiers.
+» Les projets Nova™ peuvent intégrer des composants développés par des tiers.
 
-- 🔹 | Ces composants restent soumis à leurs propres licences et conditions d'utilisation.
-- 🔹 | Le titulaire de Nova™ ne revendique aucun droit de propriété sur les éléments appartenant à des tiers.
-- 🔹 | Les droits accordés par les licences tierces ne peuvent pas être supprimés ou restreints par la présente licence.
-- 🔹 | Les utilisateurs doivent respecter les conditions applicables à ces composants lorsqu'elles les concernent.
+- 🔹 | Chaque composant reste soumis à sa propre licence.
+- 🔹 | Le titulaire ne revendique aucun droit sur les créations appartenant à des tiers.
+- 🔹 | Cette licence ne peut pas restreindre les droits accordés par les licences tierces.
+- 🔹 | Les conditions applicables à ces composants doivent être respectées.
 
-» La présente licence concerne uniquement les éléments sur lesquels le titulaire des droits dispose effectivement des droits nécessaires.
+» Cette licence couvre uniquement les éléments dont le titulaire détient les droits nécessaires.
 
 ---
 
 ## ⚖️ 11. Droit applicable et dispositions finales
 
-» La présente licence est soumise au droit français, sous réserve des règles impératives éventuellement applicables.
+» Cette licence est soumise au droit français, sous réserve des règles impératives applicables.
 
-- 🔹 | Tout différend pourra, dans un premier temps, faire l'objet d'une tentative de résolution amiable.
-- 🔹 | À défaut de résolution amiable, le litige pourra être porté devant les juridictions compétentes conformément aux règles légales applicables.
-- 🔹 | Si une disposition de cette licence est déclarée invalide ou inapplicable, les autres dispositions demeurent applicables dans la mesure permise par la loi.
-- 🔹 | L'absence d'application ponctuelle d'une disposition ne constitue pas une renonciation définitive aux droits correspondants.
+- 🔹 | Tout différend peut d'abord faire l'objet d'une tentative de résolution amiable.
+- 🔹 | En l'absence d'accord, les juridictions compétentes pourront être saisies.
+- 🔹 | Une disposition invalide n'entraîne pas automatiquement l'invalidité des autres.
+- 🔹 | La non-application ponctuelle d'une clause ne constitue pas une renonciation définitive.
 
 ---
 
 ## 📩 12. Contact et support
 
-» Pour toute question, demande d'autorisation, proposition de collaboration ou question concernant cette licence, veuillez contacter le titulaire des droits en privé.
+» Pour toute question, autorisation ou proposition de collaboration, contactez le titulaire des droits en privé.
 
-» Les demandes seront traitées dans la mesure du possible. Les réponses ne sont pas nécessairement immédiates.
+» Les demandes sont traitées dans la mesure du possible et les réponses ne sont pas nécessairement immédiates.
 
-» Toute demande de réutilisation, de reproduction, de modification ou d'exploitation des éléments propriétaires doit recevoir une autorisation écrite préalable.
+» Toute réutilisation ou exploitation des éléments propriétaires nécessite une autorisation écrite préalable.
 
 ---
 
 **© 2026 — Écosystème Nova™. Tous droits réservés sur les éléments originaux dont le titulaire détient les droits.**
 
-*Cette licence ne remplace pas les licences applicables aux composants tiers.*
+*Les composants tiers restent soumis à leurs propres licences.*
