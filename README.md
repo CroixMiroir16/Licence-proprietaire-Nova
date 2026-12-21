@@ -132,7 +132,7 @@
 - 🔑 | Peut accéder aux fichiers nécessaires à sa participation.
 - 🔑 | Peut récupérer et réutiliser certains codes Nova™ dans ses propres projets.
 - 🔑 | Seuls les codes identifiés ou validés par écrit sont concernés.
-- 🔑 | Cette autorisation exclut les ressources graphiques, identifiants et informations confidentielles, sauf accord contraire.
+- 🔑 | Cette autorisation exclut ressources graphiques, identifiants et informations confidentielles.
 - 🔑 | Les droits des auteurs et titulaires tiers doivent être respectés.
 - 🔑 | Cette autorisation ne lui confère aucune propriété sur l'ensemble de Nova™.
 
